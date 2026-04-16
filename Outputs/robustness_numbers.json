@@ -1,0 +1,64 @@
+{
+  "initial_lcc_size": 33696,
+  "lcc_after_10_targeted_removals": 30744,
+  "lcc_after_25_targeted_removals": 29272,
+  "lcc_after_50_targeted_removals": 27316,
+  "num_targeted_removals": 50,
+  "num_random_trials": 10,
+  "random_baseline_mean_first_values": [
+    33696,
+    33695,
+    33694,
+    33689,
+    33688
+  ],
+  "random_baseline_std_first_values": [
+    0.0,
+    0.29999999999999993,
+    0.4,
+    11.851160280748886,
+    11.933566105737212
+  ],
+  "pagerank_top_10": [
+    {
+      "node": 271,
+      "score": 0.011403033206419748
+    },
+    {
+      "node": 144,
+      "score": 0.003228111394184455
+    },
+    {
+      "node": 80,
+      "score": 0.0030076300160099697
+    },
+    {
+      "node": 191,
+      "score": 0.0029570824688975174
+    },
+    {
+      "node": 93,
+      "score": 0.0029295871965246655
+    },
+    {
+      "node": 92,
+      "score": 0.0029004405528320083
+    },
+    {
+      "node": 197,
+      "score": 0.0027793114127062733
+    },
+    {
+      "node": 148,
+      "score": 0.002548206622663986
+    },
+    {
+      "node": 245,
+      "score": 0.0023396298106885738
+    },
+    {
+      "node": 2284,
+      "score": 0.0021776314826380894
+    }
+  ]
+}
